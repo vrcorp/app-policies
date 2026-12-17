@@ -4,5 +4,6 @@ Situs statis GitHub Pages untuk kebijakan privasi aplikasi. Setiap aplikasi mend
 
 - Seayat: `seayat/privacy.html`
 - Durar: `durar/privacy.html`
+- Cozy Tidy: `cozy-tidy/privacy.html`
 
 Kontak: hazen.techno.id@gmail.com.
